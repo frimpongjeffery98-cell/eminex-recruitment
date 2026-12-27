@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMINEX | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- LOGIN SECTION -->
+    <section id="loginSection" class="login-section">
+
+        <div class="login-box">
+
+            <h1>EMINEX</h1>
+            <p>Administrator Portal</p>
+
+            <form id="loginForm">
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Username"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required
+                >
+
+                <button type="submit">
+                    LOGIN TO DASHBOARD
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD SECTION -->
+    <section id="dashboardSection" class="dashboard-section hidden">
+
+        <aside class="sidebar">
+
+            <h2>EMINEX</h2>
+            <p>ADMIN PANEL</p>
+
+            <nav>
+                <a href="#overview">Overview</a>
+                <a href="#applications">Applications</a>
+                <a href="#analytics">Analytics</a>
+                <a href="#settings">Settings</a>
+            </nav>
+
+            <button id="logoutButton">
+                Logout
+            </button>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Welcome to EMINEX Management</p>
+                </div>
+
+                <span class="admin-badge">
+                    Administrator
+                </span>
+
+            </header>
+
+
+            <!-- OVERVIEW -->
+            <section id="overview">
+
+                <h2>Overview</h2>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <h3>Total Applicants</h3>
+                        <p id="totalApplicants">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Pending</h3>
+                        <p id="pendingApplicants">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Approved</h3>
+                        <p id="approvedApplicants">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Rejected</h3>
+                        <p id="rejectedApplicants">0</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ANALYTICS -->
+            <section id="analytics" class="dashboard-card">
+
+                <h2>Recruitment Analytics</h2>
+
+                <div class="chart-container">
+                    <canvas id="applicationChart"></canvas>
+                </div>
+
+            </section>
+
+
+            <!-- APPLICATIONS -->
+            <section id="applications" class="dashboard-card">
+
+                <h2>Applications Management</h2>
+
+                <div class="filter-controls">
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search applicants..."
+                    >
+
+                    <select id="statusFilter">
+                        <option value="All">All Statuses</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Approved">Approved</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+
+                    <select id="departmentFilter">
+                        <option value="All">All Departments</option>
+                        <option value="Software Development">Software Development</option>
+                        <option value="Robotics & Engineering">Robotics & Engineering</option>
+                        <option value="Artificial Intelligence">Artificial Intelligence</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="Graphics & Design">Graphics & Design</option>
+                        <option value="Marketing & Media">Marketing & Media</option>
+                        <option value="Research & Innovation">Research & Innovation</option>
+                        <option value="Administration">Administration</option>
+                    </select>
+
+                </div>
+
+                <button id="exportButton">
+                    Export Applications CSV
+                </button>
+
+                <div id="applicationsList"></div>
+
+            </section>
+
+
+            <!-- SETTINGS -->
+            <section id="settings" class="dashboard-card">
+
+                <h2>Recruitment Settings</h2>
+
+                <p>
+                    Control whether EMINEX is currently accepting applications.
+                </p>
+
+                <label class="switch">
+                    <input type="checkbox" id="recruitmentToggle">
+                    <span>Recruitment Open</span>
+                </label>
+
+                <p id="recruitmentStatus">
+                    Recruitment status loading...
+                </p>
+
+            </section>
+
+
+            <footer>
+                <p>© 2026 EMINEX. Innovate. Create. Inspire.</p>
+            </footer>
+
+        </main>
+
+    </section>
+
+
+<script type="module" src="admin.js"></script>
+
+</body>
+</html>

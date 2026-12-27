@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMINEX | Recruitment Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- HEADER -->
+
+        <header>
+            <div class="logo">
+                EMINEX<span>.</span>
+            </div>
+
+            <button class="menu-btn" onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <nav id="navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#departments">Departments</a>
+                <a href="#apply">Apply</a>
+            </nav>
+        </header>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="badge">
+                    🚀 OFFICIAL RECRUITMENT 2027
+                </span>
+
+                <h1>
+                    BUILD THE <span>FUTURE.</span>
+                    <br>
+                    JOIN EMINEX.
+                </h1>
+
+                <p>
+                    We are looking for creative minds,
+                    innovators and passionate individuals
+                    ready to build something extraordinary.
+                </p>
+
+                <a href="#apply" class="primary-btn">
+                    Apply To Join →
+                </a>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <h2>08</h2>
+                        <p>Departments</p>
+                    </div>
+
+                    <div>
+                        <h2>∞</h2>
+                        <p>Possibilities</p>
+                    </div>
+
+                    <div>
+                        <h2>2027</h2>
+                        <p>Our Journey</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="circle">
+                    <div class="inner-circle">
+                        E
+                    </div>
+                </div>
+
+                <div class="floating-card">
+                    ✦ Innovation Starts Here
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about" id="about">
+
+            <span class="section-label">WHO WE ARE</span>
+
+            <h2>
+                More Than A Team.
+                <span>A Vision.</span>
+            </h2>
+
+            <p>
+                EMINEX is a technology-focused initiative
+                built around innovation, robotics,
+                engineering, creativity and teamwork.
+
+                We believe that great ideas become
+                extraordinary achievements when
+                talented people work together.
+            </p>
+
+        </section>
+
+
+        <!-- DEPARTMENTS -->
+
+        <section class="departments" id="departments">
+
+            <span class="section-label">
+                FIND YOUR PLACE
+            </span>
+
+            <h2>
+                Explore Our Departments
+            </h2>
+
+            <div class="department-grid">
+
+                <div class="department-card">
+                    <span>💻</span>
+                    <h3>Software Development</h3>
+                    <p>Build applications and digital solutions.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>🤖</span>
+                    <h3>Robotics & Engineering</h3>
+                    <p>Design intelligent machines and robots.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>🧠</span>
+                    <h3>Artificial Intelligence</h3>
+                    <p>Explore intelligent technology.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>🌐</span>
+                    <h3>Web Development</h3>
+                    <p>Create modern digital experiences.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>🎨</span>
+                    <h3>Graphics & Design</h3>
+                    <p>Bring creative ideas to life.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>📢</span>
+                    <h3>Marketing & Media</h3>
+                    <p>Build our brand and reach people.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>🔬</span>
+                    <h3>Research & Innovation</h3>
+                    <p>Discover new possibilities.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>👥</span>
+                    <h3>Administration</h3>
+                    <p>Support and coordinate our team.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APPLICATION FORM -->
+
+        <section class="application" id="apply">
+
+            <span class="section-label">
+                BECOME A MEMBER
+            </span>
+
+            <h2>
+                Your Journey Starts Here.
+            </h2>
+
+            <p class="form-description">
+                Complete the application form below
+                to express your interest in joining EMINEX.
+            </p>
+
+            <form id="applicationForm">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Age</label>
+
+                    <input
+                        type="number"
+                        id="age"
+                        min="13"
+                        max="100"
+                        placeholder="Enter your age"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="example@email.com"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>WhatsApp Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Country</label>
+
+                    <input
+                        type="text"
+                        id="country"
+                        placeholder="Your country"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label>Select Department</label>
+
+                    <select id="department" required>
+
+                        <option value="">
+                            Choose a department
+                        </option>
+
+                        <option>Software Development</option>
+                        <option>Robotics & Engineering</option>
+                        <option>Artificial Intelligence</option>
+                        <option>Web Development</option>
+                        <option>Graphics & Design</option>
+                        <option>Marketing & Media</option>
+                        <option>Research & Innovation</option>
+                        <option>Administration</option>
+
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Your Skills</label>
+
+                    <textarea
+                        id="skills"
+                        placeholder="Tell us about your skills..."
+                        required
+                    ></textarea>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Why Do You Want To Join EMINEX?</label>
+
+                    <textarea
+                        id="reason"
+                        placeholder="Tell us why you want to join..."
+                        required
+                    ></textarea>
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    SUBMIT APPLICATION →
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <h2>EMINEX<span>.</span></h2>
+
+            <p>
+                Innovate. Create. Inspire.
+            </p>
+
+            <p class="copyright">
+                © 2027 EMINEX. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
